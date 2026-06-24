@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+.venv/
+venv/
+env/
+myvenv/
+hybrid_ocr/.venv/
+hybrid_ocr/myvenv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated OCR outputs
+*.csv
+*.log
+tmp/
